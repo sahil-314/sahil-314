@@ -7,7 +7,6 @@ I'm interested in distributed systems, data infrastructure, and
 applied machine learning. I enjoy building systems that remain
 reliable under failure and evaluating how they perform in practice.
 
-Currently seeking Summer 2027 software engineering and AI/ML internships.
 
 ## Featured Projects
 
